@@ -22,3 +22,7 @@ A simple wishlist web application built with React and Vite on the frontend and 
 
 ## Author
 Azhar Danyal
+
+## Future Improvements
+- User login system
+- Edit whishlist items
